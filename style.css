@@ -1,0 +1,223 @@
+* { 
+  margin: 0; 
+  padding: 0; 
+  box-sizing: border-box; 
+}
+
+body { 
+  font-family: 'Segoe UI', sans-serif; 
+  background: #eef0f8; 
+  padding: 30px 15px; 
+}
+
+.container { 
+  max-width: 680px; 
+  margin: auto; 
+}
+
+.top-section { 
+  display: flex; 
+  gap: 15px; 
+  margin-bottom: 15px; 
+}
+
+.box { 
+  background: #fff; 
+  border-radius: 10px; 
+  padding: 20px; 
+  flex: 1; 
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06); 
+}
+
+.box h3 { 
+  font-size: 15px; 
+  color: #222; 
+  margin-bottom: 12px; 
+}
+
+.box input { 
+  width: 100%; 
+  padding: 9px 12px; 
+  border: 1.5px solid #d8ddf0; 
+  border-radius: 7px; 
+  font-size: 13px; 
+  color: #444; 
+  margin-bottom: 10px; 
+  outline: none; 
+  display: block; 
+}
+
+.box input::placeholder { 
+  color: #b0b5c8; 
+}
+
+.box input:focus { 
+  border-color: #5c6df5; 
+}
+
+.box button { 
+  background: #5c6df5; 
+  color: #fff; 
+  border: none; 
+  padding: 9px 18px; 
+  border-radius: 7px; 
+  font-size: 13px; 
+  cursor: pointer; 
+}
+
+.box button:hover { 
+  background: #4a5be0; 
+}
+
+.summary { 
+  background: #5c6df5; 
+  border-radius: 10px; 
+  display: flex; 
+  justify-content: space-around; 
+  padding: 18px 10px; 
+  margin-bottom: 15px; 
+  text-align: center; 
+}
+
+.summary div p { 
+  font-size: 12px; 
+  color: rgba(255,255,255,0.8); 
+  margin-bottom: 5px; 
+}
+
+.summary div span { 
+  font-size: 22px; 
+  font-weight: 700; 
+  color: #fff; 
+}
+
+.list-box { 
+  background: #fff; 
+  border-radius: 10px; 
+  padding: 20px; 
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06); 
+}
+
+.list-box h3 { 
+  font-size: 15px; 
+  color: #222; 
+  margin-bottom: 14px; 
+}
+
+#emptyMsg { 
+  text-align: center; 
+  color: #b0b5c8; 
+  font-size: 13px; 
+  padding: 10px 0; 
+}
+
+ul { 
+  list-style: none; 
+}
+
+ul li { 
+  display: flex; 
+  align-items: center; 
+  gap: 10px; 
+  padding: 10px 0; 
+  border-bottom: 1px solid #f0f2fa; 
+}
+
+ul li:last-child { 
+  border-bottom: none; 
+}
+
+.bar { 
+  width: 4px; 
+  height: 32px; 
+  background: #5c6df5; 
+  border-radius: 3px; 
+  flex-shrink: 0; 
+}
+
+.item-name { 
+  flex: 1; 
+  font-size: 14px; 
+  color: #333; 
+}
+
+.item-cost { 
+  font-size: 14px; 
+  color: #333; 
+  margin-right: 8px; 
+}
+
+.edit-btn { 
+  background: none; 
+  border: none; 
+  color: #5c6df5; 
+  cursor: pointer; 
+  font-size: 15px; 
+}
+
+.delete-btn { 
+  background: none; 
+  border: none; 
+  color: #c5cce8; 
+  cursor: pointer; 
+  font-size: 15px; 
+}
+
+.modal-bg { 
+  display: none; 
+  position: fixed; 
+  inset: 0; 
+  background: rgba(0,0,0,0.28); 
+  z-index: 50; 
+  justify-content: center; 
+  align-items: center; 
+}
+
+.modal-bg.active { 
+  display: flex; 
+}
+
+.modal { 
+  background: #fff; 
+  border-radius: 10px; 
+  padding: 24px; 
+  width: 300px; 
+}
+
+.modal h3 { 
+  font-size: 14px; 
+  color: #333; 
+  margin-bottom: 12px; 
+}
+
+.modal input { 
+  width: 100%; 
+  padding: 9px 12px; 
+  border: 1.5px solid #d8ddf0; 
+  border-radius: 7px; 
+  font-size: 13px; 
+  margin-bottom: 10px; 
+  outline: none; 
+  display: block; 
+}
+
+.modal-actions { 
+  display: flex; 
+  gap: 10px; 
+}
+
+.modal-actions button { 
+  flex: 1; 
+  padding: 9px; 
+  border: none; 
+  border-radius: 7px; 
+  font-size: 13px; 
+  cursor: pointer; 
+  background: #5c6df5; 
+  color: #fff; 
+}
+
+.modal-actions .cancel-btn { 
+  background: #eef0f8; 
+  color: #555; 
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Budget Tracker</title>
+  
+ 
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <div class="top-section">
+    <div class="box">
+      <h3>Budget</h3>
+      <input type="number" id="budgetInput" placeholder="Enter Total Amount">
+      <button onclick="setBudget()">Set Budget</button>
+    </div>
+    <div class="box">
+      <h3>Expenses</h3>
+      <input type="text" id="itemName" placeholder="Enter Title of Product">
+      <input type="number" id="itemCost" placeholder="Enter Cost of Product">
+      <button onclick="addItem()">Check Amount</button>
+    </div>
+  </div>
+
+  <div class="summary">
+    <div>
+      <p>Total Budget</p>
+      <span id="totalBudget">0</span>
+    </div>
+    <div>
+      <p>Expenses</p>
+      <span id="totalExpense">0</span>
+    </div>
+    <div>
+      <p>Balance</p>
+      <span id="totalBalance">0</span>
+    </div>
+  </div>
+
+  <div class="list-box">
+    <h3>Expense List</h3>
+    <ul id="expenseList"></ul>
+    <p id="emptyMsg">No expenses yet.</p>
+  </div>
+
+</div>
+
+
+<div class="modal-bg" id="modalBg">
+  <div class="modal">
+    <h3>Edit Expense</h3>
+    <input type="text" id="editName" placeholder="Title">
+    <input type="number" id="editCost" placeholder="Cost">
+    <div class="modal-actions">
+      <button class="cancel-btn" onclick="closeModal()">Cancel</button>
+      <button onclick="saveEdit()">Save</button>
+    </div>
+  </div>
+</div>
+
+
+<script src="app.js"></script>
+</body>
+</html>
